@@ -1,5 +1,3 @@
-#To-Do
-#Extract the standard deviation (std) of android and iOS users.
 android_std = android_time.std()
 ios_std = ios_time.std()
 
