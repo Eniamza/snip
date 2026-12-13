@@ -1,5 +1,3 @@
-#To-Do
-#Extract the sample size/ count of android and iOS users.
 android_n = android_time.count()
 ios_n = ios_time.count()
 
